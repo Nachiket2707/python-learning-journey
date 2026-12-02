@@ -4,7 +4,7 @@ Python learning notes, clear explanations, and runnable illustrative examples.
 
 ## Topics studied
 
-This published collection focuses on **Python Level 1 topics**, related introductory data concepts, and **Level 2 Module 1: Object-Oriented Programming**.
+This published collection focuses on **Python Level 1 topics**, related introductory data concepts, and **Level 2 Modules 1–8**.
 
 Read [the topic overview](PROGRESS.md) for a guide to the material:
 
@@ -12,7 +12,8 @@ Read [the topic overview](PROGRESS.md) for a guide to the material:
 2. [Exceptions, file paths, text, CSV, and JSON](notes/Level%201/files_and_exceptions.md)
 3. [Collections and basic functions](notes/Level%201/03_collections_and_functions.md)
 4. [Data visualization concepts](notes/Level%201/05_data_visualization.md)
-5. [Level 2 Module 1: Object-Oriented Programming](notes/Level-2/oop.md)
+5. [Level 2 Modules 1–8: lessons and runnable code](notes/Level-2/README.md)
+6. [Module exam exercises and reference implementations](exams/Level-2/README.md)
 
 The scripts are illustrative examples prepared for this repository, using fictional data. This collection records topics studied rather than claiming that every exercise has been completed or that mastery has been independently assessed.
 
