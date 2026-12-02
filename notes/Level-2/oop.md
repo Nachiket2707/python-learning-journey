@@ -138,3 +138,15 @@ Invalid score: Score must be between 0 and 100.
 
 [Official Python tutorial: Classes](https://docs.python.org/3/tutorial/classes.html)
 
+## Runnable reference and module exam
+
+[Complete standalone Python example](../../exercises/level2/module01_objects.py) · [Module 1 exam reference](../../exams/Level-2/README.md#module-1) · [All Level 2 modules](README.md)
+
+Run `python3 exercises/level2/module01_objects.py` from the repository root. This prepared reference uses fictional data.
+
+```text
+Student: Alex
+Total: 253
+Average: 84.33
+Passed: True
+```
