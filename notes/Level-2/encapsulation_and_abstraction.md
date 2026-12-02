@@ -98,3 +98,16 @@ Both help make code easier to maintain: callers rely on a small, clear interface
 
 - [Python `property` documentation](https://docs.python.org/3/library/functions.html#property)
 - [Python abstract base classes documentation](https://docs.python.org/3/library/abc.html)
+
+## Runnable reference and module exam
+
+[Complete standalone Python example](../../exercises/level2/module03_encapsulation.py) · [Module 3 exam reference](../../exams/Level-2/README.md#module-3) · [All Level 2 modules](README.md)
+
+Run `python3 exercises/level2/module03_encapsulation.py` from the repository root. This prepared reference uses fictional data.
+
+```text
+Balance: 600
+Demo payment: 250.00
+Balance cannot be negative
+Balance preserved: 600
+```
