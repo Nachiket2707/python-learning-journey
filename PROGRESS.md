@@ -2,7 +2,7 @@
 
 A growing collection of Python learning notes and illustrative examples.
 
-Published scope: **Python Level 1 topics**, related introductory data concepts, and Level 2 lesson notes for **Module 1: Object-Oriented Programming** and **Module 3: Encapsulation and Abstraction**. This guide describes the material included here; it is not a certification of complete curriculum coverage.
+Published scope: **Python Level 1 topics**, related introductory data concepts, and **Level 2 lesson notes and complete examples for Modules 1–8**. This guide describes the material included here; it is not a certification of complete curriculum coverage.
 
 ## Learning guide
 
@@ -13,10 +13,20 @@ Published scope: **Python Level 1 topics**, related introductory data concepts, 
 | [Collections and functions](notes/Level%201/03_collections_and_functions.md) | Lists, tuples, sets, dictionaries, function parameters, return values, loops, and empty-input handling | [Collection functions](exercises/session_review/function_tools.py) |
 | [Data visualization](notes/Level%201/05_data_visualization.md) | Line styling, heatmaps, histograms, and boxplot summaries | Concept notes and chart-selection guide |
 
-## Level 2 lesson notes
+## Level 2 Modules 1–8
 
-- [Object-Oriented Programming](notes/Level-2/oop.md) covers classes and objects, `__init__`, `self`, instance methods, and instance versus class attributes. It includes an illustrative student example.
-- [Encapsulation and Abstraction](notes/Level-2/encapsulation_and_abstraction.md) explains controlled attribute access with properties, Python’s access conventions, and abstract base classes with a shared payment interface.
+| Module | Topic | Code |
+| --- | --- | --- |
+| 1 | [Object-Oriented Programming](notes/Level-2/oop.md) | [Runnable example](exercises/level2/module01_objects.py) |
+| 2 | [Inheritance and Polymorphism](notes/Level-2/inheritance_and_polymorphism.md) | [Runnable example](exercises/level2/module02_inheritance.py) |
+| 3 | [Encapsulation and Abstraction](notes/Level-2/encapsulation_and_abstraction.md) | [Runnable example](exercises/level2/module03_encapsulation.py) |
+| 4 | [Advanced Functions and Decorators](notes/Level-2/advanced_functions_and_decorators.md) | [Runnable example](exercises/level2/module04_decorators.py) |
+| 5 | [Iterators and Generators](notes/Level-2/iterators_and_generators.md) | [Runnable example](exercises/level2/module05_iteration.py) |
+| 6 | [Modules and Packages](notes/Level-2/modules_and_packages.md) | [Runnable example](exercises/level2/module06_packages/main.py) |
+| 7 | [Comprehensions and Functional Programming](notes/Level-2/comprehensions_and_functional_programming.md) | [Runnable example](exercises/level2/module07_functional.py) |
+| 8 | [Context Managers and Advanced File Operations](notes/Level-2/context_managers_and_files.md) | [Runnable example](exercises/level2/module08_context_managers.py) |
+
+[Module exam notes](exams/Level-2/README.md) connect understanding checks with complete reference code and distinguish recorded exercises from illustrative implementations. Published coverage is not an assertion that every exam has a verified final result.
 
 ## Running the examples
 
